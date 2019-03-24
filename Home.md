@@ -17,3 +17,4 @@
 Документация:
  * [Архитектура МЭСМ-6](Architecture)
  * [Микроархитектура процессора МЭСМ-6](Microarchitecture)
+ * [Модель Digital](DigitalModel)
